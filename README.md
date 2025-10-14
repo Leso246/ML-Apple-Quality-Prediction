@@ -1,3 +1,5 @@
+[Italian README](README-IT.md)
+
 # 🍎 Machine Learning Project: Apple Quality
 
 This project was carried out for the **Machine Learning** course, first year of the Master’s Degree in Computer Science at the University of Milano-Bicocca (UNIMIB), February 2025 exam session.
@@ -11,6 +13,4 @@ To determine which model performs better, they were compared in terms of accurac
 ## 👥 Authors
 
 - Andrea Broccoletti ([GitHub](https://github.com/BrockDeveloper))
-- Simone Lesinigo ([GitHub](https://github.com/leso246))
-
-[Italian README](README-IT.md)
+- Simone Lesinigo ([GitHub](https://github.com/simone-lesinigo))

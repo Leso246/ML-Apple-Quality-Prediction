@@ -1,3 +1,5 @@
+[English README](README.md)
+
 # 🍎 Progetto Machine Learning: Apple Quality
 
 Questo progetto è stato realizzato per il corso di **Machine Learning**, primo anno del Corso di Laurea Magistrale in Informatica presso l'Università degli Studi di Milano-Bicocca (UNIMIB), appello di Febbraio 2025.
@@ -9,6 +11,4 @@ L'obiettivo di questo elaborato è lo sviluppo di due modelli di apprendimento a
 ## 👥 Autori
 
 - Broccoletti Andrea ([GitHub](https://github.com/BrockDeveloper))
-- Lesinigo Simone ([GitHub](https://github.com/leso246))
-
-[English README](README.md)
+- Lesinigo Simone ([GitHub](https://github.com/simone-lesinigo))
