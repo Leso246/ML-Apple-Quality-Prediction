@@ -2,7 +2,7 @@
 
 # 🍎 Progetto Machine Learning: Apple Quality
 
-Questo progetto è stato realizzato per il corso di **Machine Learning**, primo anno del Corso di Laurea Magistrale in Informatica presso l'Università degli Studi di Milano-Bicocca (UNIMIB), appello di Febbraio 2025.
+Questo progetto è stato realizzato per il corso di **Machine Learning**, primo anno del Corso di Laurea Magistrale in Informatica presso l'Università degli Studi di Milano-Bicocca (UniMiB), appello di Febbraio 2025.
 
 > **Esito:** 30L/30
 

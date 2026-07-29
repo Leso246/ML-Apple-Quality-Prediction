@@ -2,7 +2,7 @@
 
 # 🍎 Machine Learning Project: Apple Quality
 
-This project was carried out for the **Machine Learning** course, first year of the Master’s Degree in Computer Science at the University of Milano-Bicocca (UNIMIB), February 2025 exam session.
+This project was carried out for the **Machine Learning** course, first year of the Master’s Degree in Computer Science at the University of Milano-Bicocca (UniMiB), February 2025 exam session.
 
 > **Grade:** 30L/30
 
